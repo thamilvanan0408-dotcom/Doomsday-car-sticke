@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The end is nigh. At least make your bumper funny. Meet the Doomsday car sticker.">
+  <title>Doomsday Sticker Co. — The End Is Nigh. Drive Accordingly.</title>
+  <style>
+    :root{
+      --ink:#171717; --paper:#f4eddf; --acid:#d9ff3f; --orange:#ff6338;
+      --muted:#777267; --line:rgba(23,23,23,.18);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .topbar{background:var(--ink);color:var(--paper);text-align:center;padding:10px 16px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    header{max-width:1180px;margin:auto;padding:22px 5%;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:1000;font-size:18px;letter-spacing:-.07em;line-height:.9}
+    .logo span{display:block;color:var(--orange);font-size:10px;letter-spacing:.2em;margin-top:5px}
+    nav{display:flex;gap:28px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+    .nav-cta{background:var(--ink);color:white;padding:12px 17px;border-radius:3px}
+    .hero{max-width:1180px;margin:30px auto 80px;padding:0 5%;display:grid;grid-template-columns:1.05fr .95fr;gap:5%;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;background:var(--acid);padding:9px 12px;transform:rotate(-2deg)}
+    h1{font-size:clamp(58px,8.5vw,112px);line-height:.83;letter-spacing:-.095em;margin:27px 0 24px;font-weight:1000;text-transform:uppercase}
+    h1 em{font-style:normal;color:var(--orange);display:block}
+    .hero-copy{font-size:17px;line-height:1.55;max-width:430px;color:#514e47}
+    .actions{display:flex;gap:12px;align-items:center;margin-top:30px;flex-wrap:wrap}
+    .button{display:inline-block;background:var(--orange);color:#fff;padding:17px 23px;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.12em;box-shadow:5px 5px 0 var(--ink);transition:.2s}
+    .button:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+    .text-link{font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;border-bottom:2px solid var(--ink);padding:8px 0}
+    .visual{position:relative;min-height:510px;display:grid;place-items:center}
+    .sunburst{position:absolute;width:420px;height:420px;border-radius:50%;background:var(--acid);opacity:.95}
+    .sticker-card{position:relative;width:min(100%,430px);aspect-ratio:1/1.04;background:#222;border:9px solid #fff;outline:2px solid var(--ink);box-shadow:18px 18px 0 rgba(23,23,23,.18);transform:rotate(4deg);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;overflow:hidden}
+    .sticker-card:before{content:"";position:absolute;inset:12px;border:2px dashed rgba(255,255,255,.35);border-radius:3px}
+    .warning{font-size:12px;font-weight:900;letter-spacing:.28em;color:var(--acid);z-index:1}
+    .skull{font-size:clamp(95px,15vw,160px);line-height:1.1;filter:grayscale(1);z-index:1;text-shadow:5px 5px 0 var(--orange)}
+    .sticker-title{text-align:center;font-size:clamp(29px,4vw,43px);line-height:.9;font-weight:1000;letter-spacing:-.07em;text-transform:uppercase;z-index:1}
+    .sticker-title span{color:var(--acid)}
+    .tiny-type{font-size:9px;letter-spacing:.22em;font-weight:900;margin-top:17px;z-index:1}
+    .burst-label{position:absolute;right:0;bottom:30px;background:var(--orange);color:white;padding:15px 17px;font-size:12px;font-weight:1000;text-transform:uppercase;transform:rotate(-8deg);box-shadow:4px 4px 0 var(--ink)}
+    .ticker{background:var(--acid);border-block:2px solid var(--ink);overflow:hidden;white-space:nowrap;padding:15px 0;font-size:13px;font-weight:1000;letter-spacing:.15em;text-transform:uppercase}
+    .ticker span{display:inline-block;padding-left:30px}
+    .section{max-width:1180px;margin:0 auto;padding:90px 5%}
+    .section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:35px}
+    h2{font-size:clamp(38px,6vw,66px);line-height:.9;letter-spacing:-.08em;text-transform:uppercase;margin:0;max-width:600px}
+    .section-head p{max-width:290px;color:var(--muted);line-height:1.5;font-size:14px;margin:0}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .feature{border:1px solid var(--line);padding:27px;min-height:205px;background:rgba(255,255,255,.22)}
+    .feature .icon{font-size:30px}
+    .feature h3{font-size:18px;text-transform:uppercase;letter-spacing:-.04em;margin:22px 0 8px}
+    .feature p{color:var(--muted);font-size:13px;line-height:1.55;margin:0}
+    .product{background:var(--ink);color:var(--paper)}
+    .product-inner{max-width:1180px;margin:auto;padding:85px 5%;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+    .product-art{background:var(--acid);color:var(--ink);padding:35px;transform:rotate(-3deg);box-shadow:12px 12px 0 var(--orange);text-align:center}
+    .product-art .big{font-size:clamp(90px,14vw,150px);line-height:1}
+    .product-art strong{display:block;font-size:clamp(26px,4vw,42px);line-height:.9;letter-spacing:-.08em;text-transform:uppercase}
+    .product-copy .eyebrow{background:var(--orange);color:white}
+    .product-copy h2{margin:25px 0 18px}
+    .product-copy p{color:#c3bfb5;line-height:1.6;font-size:15px}
+    .price{font-size:32px;font-weight:1000;margin:22px 0}
+    .price small{font-size:12px;color:#aaa;font-weight:500}
+    .product-copy .button{background:var(--acid);color:var(--ink);box-shadow:5px 5px 0 var(--orange)}
+    .quote{max-width:900px;margin:auto;text-align:center;padding:90px 5%}
+    .quote blockquote{font-size:clamp(30px,5vw,54px);line-height:1;letter-spacing:-.07em;font-weight:1000;margin:0;text-transform:uppercase}
+    .quote cite{display:block;font-style:normal;color:var(--muted);font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;margin-top:25px}
+    footer{background:var(--orange);padding:35px 5%;display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.1em}
+    @media(max-width:760px){
+      nav{display:none}.hero{grid-template-columns:1fr;margin-top:25px;gap:15px}.visual{min-height:390px}.sunburst{width:300px;height:300px}
+      .sticker-card{width:min(88%,360px)}.burst-label{right:3%;bottom:8px}
+      .section-head{display:block}.section-head p{margin-top:18px}.features{grid-template-columns:1fr}
+      .product-inner{grid-template-columns:1fr;gap:55px}.product-art{max-width:440px;margin:auto;width:100%}
+      footer{display:block;line-height:2.2}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">⚠️ End-of-the-world energy. Everyday-driver pricing. ⚠️</div>
+  <header>
+    <a class="logo" href="#">DOOMSDAY<span>STICKER CO.</span></a>
+    <nav><a href="#why">Why us</a><a href="#sticker">The sticker</a><a href="#reviews">Field reports</a></nav>
+    <a class="nav-cta" href="#sticker">Get prepared ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">☢ Officially unofficial apocalypse gear</div>
+        <h1>The end is <em>nigh.</em></h1>
+        <p class="hero-copy">Your car may not survive the apocalypse. But your sense of humour absolutely should. Make your bumper the funniest thing in the wasteland.</p>
+        <div class="actions">
+          <a class="button" href="#sticker">Grab your sticker — ₹199</a>
+          <a class="text-link" href="#why">What's the big deal?</a>
+        </div>
+      </div>
+      <div class="visual" aria-label="Doomsday sticker artwork preview">
+        <div class="sunburst"></div>
+        <div class="sticker-card">
+          <div class="warning">☢ CAUTION: GOOD VIBES ONLY ☢</div>
+          <div class="skull">☠</div>
+          <div class="sticker-title">I survived<br><span>your driving.</span></div>
+          <div class="tiny-type">THE APOCALYPSE CAN WAIT.</div>
+        </div>
+        <div class="burst-label">Wasteland approved!</div>
+      </div>
+    </section>
+
+    <div class="ticker"><span>☢ STAY CALM • HONK AT THE END TIMES • LOOK GOOD IN THE WASTELAND • ☢ STAY CALM • HONK AT THE END TIMES • LOOK GOOD IN THE WASTELAND •</span></div>
+
+    <section class="section" id="why">
+      <div class="section-head">
+        <h2>Apocalypse-proof?<br>Probably not.</h2>
+        <p>But it is a tiny upgrade to your ride and a massive upgrade to your post-apocalyptic personality.</p>
+      </div>
+      <div class="features">
+        <article class="feature"><div class="icon">🌧️</div><h3>Weather? Whatever.</h3><p>Made for everyday adventures, surprise rain, blazing sun and dramatic parking-lot exits.</p></article>
+        <article class="feature"><div class="icon">🛡️</div><h3>Easy to stick.</h3><p>Peel, place, smooth it down. No toolbox, survival bunker or engineering degree required.</p></article>
+        <article class="feature"><div class="icon">😂</div><h3>Maximum side-eye.</h3><p>A little bumper humour for traffic jams, fuel stops and the occasional zombie commute.</p></article>
+      </div>
+    </section>
+
+    <section class="product" id="sticker">
+      <div class="product-inner">
+        <div class="product-art">
+          <div class="big">☠</div>
+          <strong>Apocalypse<br>later. I'm driving.</strong>
+          <p>DOOMSDAY STICKER CO. · LIMITED SURVIVOR EDITION</p>
+        </div>
+        <div class="product-copy">
+          <div class="eyebrow">The essential non-essential</div>
+          <h2>Your bumper's<br>new personality.</h2>
+          <p>One bold sticker. Endless awkward laughs at traffic lights. Add a little end-times attitude to your car, bike, laptop or emergency snack box.</p>
+          <div class="price">₹199 <small> / one gloriously dramatic sticker</small></div>
+          <a class="button" href="mailto:hello@example.com?subject=I%20want%20the%20Doomsday%20sticker">Claim your sticker ↗</a>
+          <p style="font-size:11px;margin-top:18px">Replace this demo email link with your checkout or WhatsApp order link before publishing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" id="reviews">
+      <blockquote>“Finally, a sticker that understands my relationship with Monday traffic.”</blockquote>
+      <cite>— A highly prepared driver (probably)</cite>
+    </section>
+  </main>
+
+  <footer>
+    <div>☢ Doomsday Sticker Co. — Laugh now. Panic later.</div>
+    <div>Made for the end of the road. © 2026</div>
+  </footer>
+</body>
+</html>
